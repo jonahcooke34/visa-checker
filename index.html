@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visa Checker - Travel Visa Requirements for 199 Countries</title>
+    <meta name="description" content="Check visa requirements for travelers from any country to any destination. Updated 2025 visa information for 199 countries.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌍 Visa Checker</h1>
+            <p class="subtitle">Check travel visa requirements for 199 countries</p>
+        </header>
+
+        <main>
+            <!-- Quick Check Section -->
+            <section class="card">
+                <h2>Quick Visa Check</h2>
+                <div class="form-group">
+                    <label for="passport">My Passport:</label>
+                    <select id="passport" class="country-select">
+                        <option value="">Select your passport country...</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="destination">Going To:</label>
+                    <select id="destination" class="country-select">
+                        <option value="">Select destination...</option>
+                    </select>
+                </div>
+                <button id="checkBtn" class="btn-primary">Check Visa Requirement</button>
+                
+                <div id="result" class="result hidden"></div>
+            </section>
+
+            <!-- Passport Power Section -->
+            <section class="card">
+                <h2>Passport Power Analysis</h2>
+                <div class="form-group">
+                    <label for="passportAnalysis">Analyze Passport:</label>
+                    <select id="passportAnalysis" class="country-select">
+                        <option value="">Select a passport...</option>
+                    </select>
+                </div>
+                <button id="analyzeBtn" class="btn-secondary">Analyze</button>
+                
+                <div id="analysis" class="analysis hidden">
+                    <div class="stats-grid">
+                        <div class="stat-card stat-green">
+                            <div class="stat-number" id="visaFreeCount">-</div>
+                            <div class="stat-label">Visa-Free</div>
+                        </div>
+                        <div class="stat-card stat-blue">
+                            <div class="stat-number" id="voaCount">-</div>
+                            <div class="stat-label">Visa on Arrival</div>
+                        </div>
+                        <div class="stat-card stat-yellow">
+                            <div class="stat-number" id="etaCount">-</div>
+                            <div class="stat-label">eTA Required</div>
+                        </div>
+                        <div class="stat-card stat-orange">
+                            <div class="stat-number" id="eVisaCount">-</div>
+                            <div class="stat-label">e-Visa</div>
+                        </div>
+                        <div class="stat-card stat-red">
+                            <div class="stat-number" id="visaReqCount">-</div>
+                            <div class="stat-label">Visa Required</div>
+                        </div>
+                    </div>
+                    
+                    <div class="countries-list">
+                        <h3>Visa-Free Destinations</h3>
+                        <div id="visaFreeList" class="country-chips"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer with monetization -->
+            <section class="cta-section">
+                <h3>Need Help with Your Visa?</h3>
+                <p>Get your visa processed quickly and easily</p>
+                <div class="cta-buttons">
+                    <!-- These would be affiliate links -->
+                    <a href="#" class="btn-cta" target="_blank" rel="noopener">Apply for e-Visa →</a>
+                    <a href="#" class="btn-cta-secondary" target="_blank" rel="noopener">Travel Insurance</a>
+                </div>
+                <p class="disclaimer">* Affiliate links - we may earn a commission at no extra cost to you</p>
+            </section>
+        </main>
+
+        <footer>
+            <p>Data updated January 2025 | Source: <a href="https://www.passportindex.org" target="_blank">Passport Index</a></p>
+            <p class="disclaimer-small">Always verify visa requirements with official sources before travel</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
